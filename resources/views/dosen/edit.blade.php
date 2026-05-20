@@ -10,7 +10,7 @@
                     <h3 class="mb-0">Edit Data Dosen</h3>
                     <small>Perbarui data {{ $dosen->nama }}</small>
                 </div>
-
+{{--  --}}
                 <div class="card-body p-4">
                     <form action="{{ route('dosen.update', $dosen) }}" method="POST">
                         @method('PUT')

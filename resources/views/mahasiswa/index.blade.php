@@ -11,7 +11,7 @@
             </div>
             <a href="{{ route('mahasiswa.create') }}" class="btn btn-light">Tambah Mahasiswa</a>
         </div>
-
+{{--  --}}
         <div class="card-body p-4">
             @if (session('success'))
                 <div class="alert alert-success">{{ session('success') }}</div>

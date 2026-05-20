@@ -19,6 +19,7 @@ class Mahasiswa extends Model
         'jk',
         'alamat',
     ];
+    // 
 
     protected function casts(): array
     {

@@ -10,7 +10,7 @@
                     <h3 class="mb-0">Form Data Mahasiswa</h3>
                     <small>Input data mahasiswa baru</small>
                 </div>
-
+{{--  --}}
                 <div class="card-body p-4">
                     <form action="{{ route('mahasiswa.store') }}" method="POST">
                         @include('mahasiswa._form')

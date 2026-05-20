@@ -19,7 +19,7 @@ class Dosen extends Model
         'jk',
         'alamat',
     ];
-
+    // 
     protected function casts(): array
     {
         return [

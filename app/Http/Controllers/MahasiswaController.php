@@ -41,7 +41,7 @@ class MahasiswaController extends Controller
             ->route('mahasiswa.index')
             ->with('success', 'Data mahasiswa berhasil ditambahkan.');
     }
-
+// 
     /**
      * Display the specified resource.
      */
